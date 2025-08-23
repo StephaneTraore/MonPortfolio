@@ -10,7 +10,7 @@ export const HERO_CONTENT = `Diplômé en informatique, passionné par
   MySQL , avec Git pour la gestion de versions et
   l’optimisation des projets.`;
 
-export const ABOUT_TEXT = `💻 Développeur Web Frontend Junior
+export const ABOUT_TEXT = `Développeur Web Frontend Junior
 Récemment diplômé en informatique, je suis passionné par la 
 création d’applications web modernes, efficaces et intuitives. 
 Curieux et motivé, j’aime relever des défis et apprendre en 
@@ -23,33 +23,27 @@ En dehors du code, je suis curieux, je m’intéresse aux nouvelles technologies
 
 export const EXPERIENCES = [
   {
-    year: "2023 - Present",
-    role: "Senior Full Stack Developer",
-    company: "Google Inc.",
-    description: `Led a team in developing and maintaining web applications using JavaScript, React.js, and Node.js. Implemented RESTful APIs and integrated with MongoDB databases. Collaborated with stakeholders to define project requirements and timelines.`,
-    technologies: ["Javascript", "React.js", "Next.js", "mongoDB"],
+    year: "juillet 2025 - Août 2025 ",
+    role: "Stagiaire Frontend Developer",
+    company: "Orange Guinée S.A.",
+    description: `Développement d'interfaces utilisateur pour une application web avec React & tailwind. Collaboration étroite avec le développeur backend pour intégrer les composants frontend aux API SpringBoot.`,
+    technologies: ["React.js","Tailwind"],
   },
   {
-    year: "2022 - 2023",
-    role: "Frontend Developer",
-    company: "Adobe",
-    description: `Designed and developed user interfaces for web applications using Next.js and React. Worked closely with backend developers to integrate frontend components with Node.js APIs. Implemented responsive designs and optimized frontend performance.`,
-    technologies: ["HTML", "CSS", "Vue.js", "mySQL"],
+    year: "juillet 2024 - septembre2024",
+    role: "Stagiaire Frontend Developer",
+    company: "CEMED Environnment",
+    description: ` Développement d'interfaces utilisateur pour une application web avec React & tailwind. Collaboration étroite avec le développeur backend pour intégrer les composants frontend aux API SpringBoot.`,
+    technologies: ["React.js", "nodejs", "wordpress", "mySQL"],
   },
   {
-    year: "2021 - 2022",
-    role: "Full Stack Developer",
-    company: "Facebook",
+    year: "juin 2023 - Août 2023",
+    role: "Stagiaire Frontend Developer ",
+    company: "CEMED Environnment",
     description: `Developed and maintained web applications using JavaScript, React.js, and Node.js. Designed and implemented RESTful APIs for data communication. Collaborated with cross-functional teams to deliver high-quality software products on schedule.`,
-    technologies: ["Python", "Svelte", "Three.js", "Postgres"],
+    technologies: ["Html", "CSS", "C#",],
   },
-  {
-    year: "2020 - 2021",
-    role: "Software Engineer",
-    company: "Paypal",
-    description: `Contributed to the development of web applications using JavaScript, React.js, and Node.js. Managed databases and implemented data storage solutions using MongoDB. Worked closely with product managers to prioritize features and enhancements.`,
-    technologies: ["Ruby", "Rails", "PHP", "Sqlite"],
-  },
+  
 ];
 
 export const PROJECTS = [

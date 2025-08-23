@@ -1,7 +1,9 @@
 import './App.css'
 import About from './components/About'
+import Experiences from './components/Experiences'
 import Hero from './components/Hero'
 import Navbar from './components/navbar'
+import Projects from './components/Projects'
 import Technologie from './components/technologie'
 
 
@@ -23,6 +25,8 @@ function App() {
             <Hero /> 
             <About /> 
             <Technologie /> 
+            <Experiences /> 
+            <Projects /> 
 
           </div>
        
