@@ -3,6 +3,7 @@ import {FaLinkedin} from "react-icons/fa"
 import {FaGithub} from "react-icons/fa"
 import {FaInstagram} from "react-icons/fa"
 const Navbar = () => {
+
   return (
     <>
     <nav className="mb-10 flex items-center justify-between py-6">
@@ -11,7 +12,7 @@ const Navbar = () => {
         </div>
 
         <div className="  flex items-center justify-between text-2xl">
-            <FaLinkedin className="mr-3"/>
+            <FaLinkedin className="mr-3 cursor-pointer" />
             <FaGithub className="mr-3" />
             <FaInstagram />
         </div>
