@@ -4,7 +4,7 @@ import Experiences from './components/Experiences'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Projects from './components/Projects'
-import Technologie from './components/technologie'
+import Technologie from './components/Technologie'
 
 
 
