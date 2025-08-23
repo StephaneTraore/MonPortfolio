@@ -12,8 +12,22 @@ const Navbar = () => {
         </div>
 
         <div className="  flex items-center justify-between text-2xl">
-            <FaLinkedin className="mr-3 cursor-pointer" />
+           <a
+              href="www.linkedin.com/in/stephane-traore-52abaa226"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+            <FaLinkedin className="mr-3 " />
+            </a>
+
+             <a
+              href="https://github.com/StephaneTraore"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
             <FaGithub className="mr-3" />
+            </a>
+            
             <FaInstagram />
         </div>
     </nav>
